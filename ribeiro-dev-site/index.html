@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Daniel Ribeiro — Ribeiro Dev. Desenvolvimento de websites e soluções digitais.">
+  <title>Daniel Ribeiro | Ribeiro Dev</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050505;
+      --surface: #111318;
+      --text: #f5f7fb;
+      --muted: #a4adbb;
+      --blue: #2583ff;
+      --cyan: #22c5ee;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 18px;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(25, 91, 190, .16), transparent 48%),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .card {
+      width: min(100%, 440px);
+      text-align: center;
+      padding: 38px 28px 30px;
+      border: 1px solid #222936;
+      border-radius: 25px;
+      background: rgba(15, 17, 22, .94);
+      box-shadow: 0 24px 80px rgba(0,0,0,.45);
+    }
+    .photo-wrap {
+      width: 142px;
+      height: 142px;
+      margin: 0 auto 22px;
+      padding: 3px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--blue), #6046d8);
+    }
+    .photo {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 35%;
+      border: 3px solid #10131a;
+      border-radius: 50%;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--cyan);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 0; font-size: clamp(2rem, 8vw, 2.7rem); letter-spacing: -.06em; }
+    .role { margin: 9px 0 20px; color: var(--muted); font-size: 1rem; }
+    .bio {
+      max-width: 330px;
+      margin: 0 auto 26px;
+      color: #c5cbd5;
+      line-height: 1.65;
+      font-size: .96rem;
+    }
+    .actions { display: grid; gap: 11px; }
+    .button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 49px;
+      padding: 13px 18px;
+      border: 1px solid #303846;
+      border-radius: 12px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 650;
+      transition: transform .18s ease, border-color .18s ease, background .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); border-color: var(--blue); background: #171d29; }
+    .primary {
+      border: 0;
+      color: white;
+      background: linear-gradient(100deg, #1769e8, #168fdb);
+    }
+    .primary:hover { border: 0; background: linear-gradient(100deg, #2479f4, #20a5eb); }
+    .instagram {
+      border-color: #b83280;
+      background: linear-gradient(110deg, #833ab4, #e1306c, #f77737);
+      color: #fff;
+    }
+    .instagram:hover {
+      border-color: #f77737;
+      background: linear-gradient(110deg, #9146c4, #ed477d, #ff914d);
+    }
+    .whatsapp {
+      border-color: #168b48;
+      background: #128C4A;
+      color: #fff;
+    }
+    .whatsapp:hover {
+      border-color: #25D366;
+      background: #075E3B;
+    }
+    .gmail {
+      border-color: #b7c1ce;
+      background: #f5f7fa;
+      color: #202733;
+    }
+    .gmail:hover {
+      border-color: #4285F4;
+      background: #e8f0fe;
+    }
+    .icon { width: 18px; height: 18px; flex: 0 0 18px; }
+    .footer { margin: 26px 0 0; color: #697386; font-size: .78rem; }
+    .footer span { color: #8e9bad; }
+    @media (max-width: 380px) {
+      .card { padding: 30px 20px 24px; }
+      .photo-wrap { width: 126px; height: 126px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="photo-wrap">
+      <img class="photo" src="assets/daniel.webp" alt="Fotografia de Daniel Ribeiro">
+    </div>
+
+    <p class="eyebrow">Ribeiro Dev</p>
+    <h1>Daniel Ribeiro</h1>
+    <p class="role">Web Developer · Soluções Digitais</p>
+
+    <p class="bio">
+      Olá! Desenvolvo websites e soluções digitais à medida.
+      Tens uma ideia ou precisas de um website para o teu negócio?
+      Vamos conversar.
+    </p>
+
+    <div class="actions">
+      <a class="button instagram" href="https://ig.me/m/devribeiro" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.9"/>
+          <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.9"/>
+          <circle cx="17.5" cy="6.8" r="1.15" fill="currentColor"/>
+        </svg>
+        Falar comigo no Instagram
+      </a>
+      <a class="button whatsapp" href="https://wa.me/351913316616?text=Ol%C3%A1%2C%20Daniel%21%20Encontrei%20o%20teu%20contacto%20atrav%C3%A9s%20do%20site%20da%20Ribeiro%20Dev%20e%20gostaria%20de%20pedir%20informa%C3%A7%C3%B5es%20sobre%20os%20teus%20servi%C3%A7os." target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.97L2.2 22l5.2-1.36A9.95 9.95 0 1 0 12.04 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.09.81.82-3.01-.2-.31A8.2 8.2 0 1 1 12.04 20.2Zm4.5-6.15c-.25-.13-1.48-.73-1.71-.81-.23-.08-.4-.13-.57.13-.17.25-.65.81-.8.98-.15.17-.3.19-.55.06-.25-.13-1.06-.39-2.02-1.25-.75-.67-1.25-1.5-1.4-1.75-.15-.25-.02-.39.11-.52.11-.11.25-.3.38-.44.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.44-.06-.13-.57-1.37-.78-1.87-.2-.49-.41-.42-.57-.43h-.49c-.17 0-.44.06-.67.32-.23.25-.88.86-.88 2.1s.9 2.43 1.03 2.6c.13.17 1.77 2.7 4.29 3.79.6.26 1.07.42 1.43.54.6.19 1.15.16 1.58.1.48-.07 1.48-.61 1.69-1.2.21-.59.21-1.1.15-1.2-.06-.1-.23-.16-.48-.29Z"/>
+        </svg>
+        Pedir orçamento pelo WhatsApp
+      </a>
+      <a class="button gmail" href="mailto:devribeiro@gmail.com?subject=Pedido%20de%20informa%C3%A7%C3%B5es%20%7C%20Ribeiro%20Dev&body=Ol%C3%A1%2C%20Daniel%21%0A%0AEncontrei%20o%20teu%20site%20e%20gostaria%20de%20pedir%20informa%C3%A7%C3%B5es%20sobre%20os%20servi%C3%A7os%20da%20Ribeiro%20Dev.%0A%0AO%20projeto%20que%20tenho%20em%20mente%20%C3%A9%3A%0A%0APrazo%20pretendido%3A%0A%0AOr%C3%A7amento%20previsto%3A%0A%0AObrigado%21">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 6.5 12 13l9-6.5M4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11A1.5 1.5 0 0 1 4.5 5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Enviar email
+      </a>
+      <a class="button" href="https://github.com/Ribeiro-MD" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.77 2.02 3.3 1.55.1-.72.39-1.21.7-1.49-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.04-1.14 3.04-1.14.61 1.53.23 2.67.12 2.95.71.78 1.14 1.77 1.14 2.99 0 4.27-2.6 5.21-5.08 5.49.4.35.75 1.02.75 2.06v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
+        </svg>
+        Ver GitHub
+      </a>
+    </div>
+
+    <p class="footer">© <span id="year"></span> <span>Ribeiro Dev</span></p>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
